@@ -3,14 +3,12 @@ pipeline {
 
     agent any
 
-    stages {
+    options {
+        timeout(time: 15, unit: 'MINUTES')
+        timestamps()
+    }
 
-        stage('Checkout') {
-            steps {
-                echo 'Getting source code from GitHub'
-                checkout scm
-            }
-        }
+    stages {
 
         stage('Install Dependencies') {
             steps {
