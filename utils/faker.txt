@@ -1,0 +1,63 @@
+What is Faker.js?
+    Its a javascript library - generates names, email addresses, phone numbers, addresses, passwords, company names, dates
+Why do we need Faker in automation testing?
+Implementing in SauceDemo application
+Generating dynamic test data
+Writing reusable test cases?
+
+Why do we need Faker?
+------------------------------------------------------------
+Without Faker                   With Faker
+------------------------------------------------------------
+Hardcoded data                  Dynamic data
+Repeated values                 Random values 
+Manual Data creation            Automatic data generation
+Limited test scenarios          More test scenarios
+Duplication data problems       Unique test data generation
+------------------------------------------------------------
+
+Faker is not a testing framework. Its a test-data generation library.
+
+Note: Faker v10 requires Node.js 20 or above
+
+faker.person.firstName()              Random first name       Hassain
+faker.person.lastName()               Random last name        Basha
+faker.person.firstName('male')        Random first name       Hassain
+faker.person.lastName('female')       Random last name        Basha
+faker.person.fullName()             Random full name        Hassain  Basha
+faker.internet.email()              Random email            hassain@gmail.com
+faker.location.zipCode()            Random postal zipCode   600117
+faker.phone.number()                Random phone number     
+faker.number.int()                  Random integer          45678
+
+1. Open SauceDemo application
+2. Login using a valid test account 'standard_user' 
+3. Add a 'SauceLab Backpack' product to the cart
+4. Navigate to the shopping cart 
+5. Click Checkout
+6. Generate a random first name 
+7. Generate a random last name 
+8. Generate a random postal code 
+9. Enter a generated information
+
+Valid Test Account:
+const username = 'standard_user'
+const password = 'secret_sauce'
+
+for login, we use static data 
+only in checkout information, we use dynamic data 
+
+Concept Name: Faker Seed - reproduce the same data when a test fails
+
+
+Seed            Result
+12345           Sequence A
+100             Sequence B
+20261213        Sequence C
+
+
+
+
+
+
+
