@@ -39,7 +39,7 @@ test.describe('Inventory', () => {
 
 })
 
-test.only('verify Sauce Labs Backpack after authentication', async ({ page }) => {
+test('verify Sauce Labs Backpack after authentication', async ({ page }) => {
 
 
     await expect(page.getByTestId('title')).toHaveText('Products')
@@ -50,7 +50,7 @@ test.only('verify Sauce Labs Backpack after authentication', async ({ page }) =>
 });
 
 
-test.only('verify Sauce Labs Bike Light after authentication', async ({ page }) => {
+test('verify Sauce Labs Bike Light after authentication', async ({ page }) => {
 
 
     await expect(page.getByTestId('title')).toHaveText('Products')
