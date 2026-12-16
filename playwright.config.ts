@@ -41,25 +41,25 @@ export default defineConfig({
   /* Configure projects for major browsers */
   projects: [
 
-    {
-      name: 'chromium',
-      use: {
-        ...devices['Desktop Chrome'],
-
-      }
-    }
-
-
-    // {
-    //   name: 'setup', 
-    //   testMatch: /.*\.setup\.ts/
-    // },
-    // // {testMatch: '**/*.setup.ts'},
     // {
     //   name: 'chromium',
-    //   use: { ...devices['Desktop Chrome'], storageState: 'playwright/.auth/user.json'}, 
-    //   dependencies: ['setup']
+    //   use: {
+    //     ...devices['Desktop Chrome'],
+
+    //   }
     // }
+
+
+    {
+      name: 'setup', 
+      testMatch: /.*\.setup\.ts/
+    },
+    // {testMatch: '**/*.setup.ts'},
+    {
+      name: 'chromium',
+      use: { ...devices['Desktop Chrome'], storageState: 'playwright/.auth/user.json'}, 
+      dependencies: ['setup']
+    }
 
 
     // {
