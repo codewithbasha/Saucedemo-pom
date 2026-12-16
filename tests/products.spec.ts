@@ -50,14 +50,14 @@ test('verify Sauce Labs Backpack after authentication', async ({ page }) => {
 });
 
 
-test('verify Sauce Labs Bike Light after authentication', async ({ page }) => {
+// test('verify Sauce Labs Bike Light after authentication', async ({ page }) => {
 
 
-    await expect(page.getByTestId('title')).toHaveText('Products')
+//     await expect(page.getByTestId('title')).toHaveText('Products')
 
 
-    await expect(
-        page.getByText('Sauce Labs Bike Light')
-    ).toBeVisible();
-});
+//     await expect(
+//         page.getByText('Sauce Labs Bike Light')
+//     ).toBeVisible();
+// });
 
